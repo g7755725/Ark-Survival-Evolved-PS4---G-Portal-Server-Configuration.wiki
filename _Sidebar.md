@@ -1,0 +1,3 @@
+To add these codes go to [G-Portal](http://www.g-portal.us) login into your G-Portal account and select your Ark Server.
+
+Once selected go to the navigation tab and select Configuration Files once you selected it we highly recommend that you backup your current code before applying ours as we do not take any responsiblity for damages to your server and this source code is free and open for the world to use!
